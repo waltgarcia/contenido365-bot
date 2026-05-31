@@ -1,6 +1,16 @@
 # Contenido365 Bot
 
-Bot de Telegram para acceder a 365 dias de contenido clinico organizado por especialidades medicas. Incluye examen diagnostico, busqueda de contenido y notificaciones programadas.
+| Bot de Telegram para acceder a 365 dias de contenido clinico organizado por especialidades medicas. Incluye examen diagnostico, busqueda de contenido y notificaciones programadas.
+
+## Como usar
+
+La forma mas facil de usar Contenido365 es como usuario final:
+
+1. Abre Telegram y busca el bot **@contenido365_bot**
+2. Envia **/start** para recibir las instrucciones iniciales
+3. Usa **/menu** para navegar el contenido por especialidad medica, o **/dia 1** para ir directamente a un dia especifico
+
+No requiere instalacion, registro ni configuracion. Funciona en cualquier dispositivo con Telegram (movil, escritorio o web).
 
 ## Funcionalidades
 
