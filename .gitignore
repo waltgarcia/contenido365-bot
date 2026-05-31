@@ -1,0 +1,21 @@
+# Entorno
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Base de datos
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Indice de contenido (se genera automaticamente)
+**/contenido_365/.indice.json
+
+# Sistema
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

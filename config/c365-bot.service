@@ -1,0 +1,16 @@
+[Unit]
+Description=Contenido365 Telegram Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=kali
+ExecStart=/usr/bin/python3 /opt/contenido365-bot/src/c365_bot_main.py
+WorkingDirectory=/opt/contenido365-bot
+EnvironmentFile=/opt/contenido365-bot/.env
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=default.target
